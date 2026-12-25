@@ -1,4 +1,4 @@
-# C++ Study
+# CppTest
 
 ![C++](https://img.shields.io/badge/Language-C++-00599C?logo=cplusplus)
 ![Visual Studio](https://img.shields.io/badge/IDE-Visual%20Studio-7739B5)
@@ -6,12 +6,11 @@
 
 ## Overview
 
-C++의 기본 문법부터 자료구조 및 알고리즘까지 학습하고
-직접 구현한 코드를 정리하는 레포지토리입니다.
+C++의 기본 문법을학습하고 직접 구현한 코드를 정리하는 레포지토리입니다.
 
 단순히 문제를 해결하는 것에 그치지 않고,
 코드의 동작 원리와 메모리 구조를 이해하며
-프로그래밍 역량을 향상시키는 것을 목표로 합니다.
+기초 프로그래밍 역량을 향상시키는 것을 목표로 진행하였습니다.
 
 ## Development Environment
 
